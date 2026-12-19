@@ -1,0 +1,36 @@
+{
+  "students": [
+    {
+      "key": "hasini",
+      "name": "Hasini",
+      "prn": ""
+    },
+    {
+      "key": "roopa",
+      "name": "Roopa",
+      "prn": ""
+    },
+    {
+      "key": "shanthiv",
+      "name": "Shanthiv",
+      "prn": ""
+    },
+    {
+      "key": "shrinithi",
+      "name": "Shrinithi",
+      "prn": ""
+    },
+    {
+      "key": "sundar ram",
+      "name": "Sundar Ram",
+      "prn": ""
+    },
+    {
+      "key": "tarun",
+      "name": "Tarun",
+      "prn": ""
+    }
+  ],
+  "has_unknown": false,
+  "noise_from_files": true
+}

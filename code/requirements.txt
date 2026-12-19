@@ -1,0 +1,9 @@
+tensorflow==2.20.0
+tf-keras==2.20.*
+tensorflow-model-optimization==0.8.1
+numpy
+scipy
+soundfile
+imageio-ffmpeg
+matplotlib
+pyserial

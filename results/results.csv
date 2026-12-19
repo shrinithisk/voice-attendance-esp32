@@ -1,0 +1,5 @@
+model,size_kb,zipped_kb,test_accuracy,laptop_ms
+FP32 baseline,268.9,246.1,0.9825,0.088
+Pruned 50% (FP32),268.9,145.8,0.9825,0.081
+PTQ INT8,74.0,47.9,0.9825,0.060
+QAT INT8,72.9,54.2,0.9825,0.057
