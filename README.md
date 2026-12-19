@@ -41,3 +41,7 @@ If macOS blocks a file: right-click → Open → Open.
 | Hold MODE while powering on | Test screen (mic level, buttons, model size, RAM, inference ms) |
 
 Attendance stays in ESP32 flash after power off. New day: hold MODE → YES.
+
+## Hardware Setup
+
+![ESP32 Hardware Setup](images/hardware_setup.jpg)
