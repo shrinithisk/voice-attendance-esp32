@@ -44,4 +44,4 @@ Attendance stays in ESP32 flash after power off. New day: hold MODE → YES.
 
 ## Hardware Setup
 
-![ESP32 Hardware Setup](images/hardware_setup.jpg)
+<img src="images/hardware_setup.jpg" alt="ESP32 Hardware Setup" width="400" />
